@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind css link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Fomt Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- custom css -->
+     <link rel="stylesheet" href="assets/css/style.css">
+     <!-- <link rel="stylesheet" href="./assets/css/output.css">
+    <link rel="stylesheet" href="./assets/css/style.css"> -->
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <!-- Heading Section Start -->
+    <section class="st-header-section  m-auto">
+        <div class="container m-auto px-4 max-w-7xl">
+        <div class="flex gap-4 items-center justify-between">
+            <div class="st-header-left w-3/5">
+                <h1>Student Registration System </h1>
+                <p>Student Registration System, a simple and efficient platform designed to manage student records. Easily add, update, view, and remove student information while keeping data organized and accessible.</p>
+            </div>
+            <div class="st-header-right w-2/5">
+                <img src="assets/images/ban-right.png" alt="girl-img">
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Heading Section End -->
+    <!-- Registration/list Section start -->
+     <section class="st-register">
+        <div class="st-navigation-wrap">
+            <div class="st-navbar flex align-center justify-center gap-4">
+                <button class="nav-btn active" id="Register">Student Registration</button>
+                <button class="nav-btn" id="Records">Student List</button>
+            </div>
+        </div>
+        <!-- Student registration form -->
+        <div class="st-register-details">
+            <div id="st-formsection" class="st-forms block m-auto">
+                <h2>Please fill out the details</h2>
+                <form class="st-registerform" method="">
+                    <div class="st-input-box">
+                        <label for="stid">Student id</label> <br>
+                        <input type="text" id="stid" class="stid" placeholder="Enter Your Id">
+                        <span class="id-error error"></span>
+                    </div>
+                    <div class="st-input-box">
+                        <label for="name">Full Name</label> <br>
+                        <input type="text" id="name" class="name" placeholder="Enter Your Name">
+                        <span class="name-error error"></span>
+                        <!-- <input type="text" id="name" class="name" placeholder="Enter Your Last Name"> -->
+                    </div>
+                    <div class="st-input-box">
+                        <label for="email">Email-Id</label> <br>
+                        <input type="text" id="email" class="email" placeholder="Enter Your Email-id">
+                        <span class="email-error error"></span>
+                    </div>
+                    <div class="st-input-box">
+                        <label for="stclass">Class</label> <br>
+                        <select id="stclass" name="stclass">
+                            <option class="1st">Select Class</option>
+                            <option class="below-1st">below 1st</option>
+                            <option class="1st-5th">1st to 5th</option>
+                            <option class="6th">6th</option>
+                            <option class="7th">7th</option>
+                            <option class="8th">8th</option>
+                            <option class="9th">9th</option>
+                            <option class="10th">10th</option>
+                            <option class="11th">11th</option>
+                            <option class="12th">12th</option>
+                        </select>
+                        <span class="class-error error"></span>
+                    </div>
+                    <div class="st-input-box">
+                        <label for="connumber">Contact Number</label> <br>
+                        <input type="tel" id="connumber" class="connumber" placeholder="Enter Your Contact Number">
+                        <span class="con-error error"></span>
+                    </div>
+                    <div class="st-input-box">
+                        <label>Gender</label> <br>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="Female">Female</label> 
+                        <br/>
+                        <span class="gender-error error"></span>
+                    </div>
+                    <div class="st-input-box">
+                        <label for="address">Address</label> <br>
+                        <textarea id="address" class="address" placeholder="Enter Your Address" rows="3" cols="5"></textarea> 
+                        <span class="address-error error"></span>
+                    </div>
+                    <div class="st-input-btn flex align-center justify-center gap-2 mt-10">
+                        <button type="submit" class="st-btn">Register<span></span></button>
+                        <button type="button" class="st-btn st-cancelbtn">Cancel<span></span></button>
+                    </div>
+                </form>
+                
+            </div>
+            <!-- Student's records -->
+            <div id="st-recordsection" class="st-record hidden">
+                <h2>All Students records</h2>
+                <table class="st-table">
+                    <thead>
+                        <tr class="flex">
+                            <!-- <th class="w-full min-w-24">#</th> -->
+                            <th class="w-full min-w-24">Student Id</th>
+                            <th class="w-full min-w-48">Student Name</th>
+                            <th class="w-full min-w-64">Email</th>
+                            <th class="w-full min-w-48">Mobile number</th>
+                            <th class="w-full min-w-64">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="st-tablecontent">
+                        <!-- <tr class="flex">
+                            <td class="w-full min-w-24">1</td>
+                            <td class="w-full min-w-24">djdf</td>
+                            <td class="w-full min-w-48">djdf</td>
+                            <td class="w-full min-w-64">djdf</td>
+                            <td class="w-full min-w-48">djdf</td>
+                            <td class="w-full min-w-64">
+                                <button class="edit-btn">
+                                    <img src="assets/images/edit-icon.svg" alt="icon">
+                                    <span class="edit-text">Edit</span>
+                                </button>
+                                <button class="delete-btn">
+                                    <img src="assets/images/delete-icon.svg" alt="icon">
+                                    <span class="edit-text">Delete</span>
+                                </button>
+                            </td>
+                        </tr> -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+     </section>
+     <!-- sucess message -->
+      <div class="st-sucess">
+        <p id="sucess-msg"></p>
+    </div>
+    <!-- Registration/list Section End -->
+    <!-- Heading Section End -->
+    <!-- custom js link -->
+     <script src="assets/js/custom.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "student-registration-system",
+  "version": "1.0.0",
+  "description": "In this Student registration system all the information related to students are covered and also edit and delete student details.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Roshu-git/Student-Registration-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Roshu-git/Student-Registration-system/issues"
+  },
+  "homepage": "https://github.com/Roshu-git/Student-Registration-system#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}

@@ -1,0 +1,311 @@
+/* ------- Common CSS Start --------- */
+*{
+    box-sizing: border-box;
+    box-shadow: none;
+
+}
+*, ::after, ::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+
+:root{
+    --primary-color:#fe4a55;
+    --secondary-color:#d76b11;
+    --black-color:#221638;
+    --yellow-color:#f7c32e;
+    --white-color:#fff;
+    --para-color:#747579;
+    --heading-color:#0a0a0a;
+    
+}
+body{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+}
+h1,h2,h3.h4,h5,h6{
+    margin: 0;
+    padding: 0;
+    line-height: 1.3;
+}
+ul,p{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+ul li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+    height: auto;   
+}
+input:focus, textarea:focus{
+    border:none;
+   outline:none;
+}
+table, td, th{
+    display: block;
+}
+.st-btn{
+    display: inline-block;
+    padding: 8px 24px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--white-color);
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.5s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+.st-btn span{
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    background-color: var(--black-color);
+    transition: width .5s ease-in-out, height .5s ease-in-out;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    border-radius: 5px;
+}
+.st-btn:hover span{
+    width: 225%;
+    height: 562.5px;
+}
+/* ------- Common CSS End ----------- */
+/* ------- Header CSS Start ----------- */
+.st-header-section{
+    position: relative;
+    padding: 0 0 80px;
+    background-color: #fffaf3;    
+}
+.st-header-section .container{
+    margin: 0 auto;
+}
+.st-header-left {
+    max-width: 600px;
+}
+.st-header-left h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    font-family: "Heebo", sans-serif;
+    padding: 0 0 15px;
+}
+.st-header-left p{
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--para-color);
+}
+.st-header-right {
+    position: relative;
+    max-width: 650px;
+    width: 100%;
+}
+.st-header-right img{
+    z-index: 9;
+    position:relative;
+}
+/* ------- Header CSS End ----------- */
+/* ------- Registration CSS Start ----------- */
+.st-register{
+    padding: 80px 0;
+}
+.st-navbar .nav-btn{
+ font-size: 18px;
+ font-weight: 500;
+ color: var(--heading-color);
+ padding: 10px;
+ background-color: transparent;
+ border-radius: 10px;
+ transition: all .5s ease-in-out;
+ cursor: pointer;
+}
+.st-navigation-wrap{
+    margin: 0 0 20px;
+}
+.st-navbar .nav-btn.active{
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+.st-forms{
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 28px #00000017;
+    padding: 30px 40px;
+    margin: 0 auto;
+}
+.st-forms h2, .st-record h2{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--heading-color);
+    text-align: center;
+    padding: 0 0 15px;
+}
+.st-forms label{
+
+}
+.st-input-box{
+    margin: 0 0 15px;
+}
+.st-input-box label {
+    font-size: 16px;
+    font-weight: 500;
+}
+.st-input-box input, .st-input-box textarea,.st-input-box select {
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #f5f5f5;
+    border: 1px solid #f5f5f5;
+    padding: 5px 15px;
+    transition: all .5s ease-in-out;
+    width: 100%;
+    margin-top: 8px;
+}
+.st-input-box input:focus, .st-input-box textarea:focus,.st-input-box select:focus,.st-input-box select:focus-visible{
+    border-color: var(--primary-color);
+}
+.st-input-box input[type="radio"]{
+    width: auto;
+    cursor: pointer;
+}
+.st-input-btn{
+    margin-top: 10px;
+}
+.st-input-box select{
+
+}
+.st-input-box select:focus{
+
+}
+/* ------- Registration CSS End ----------- */
+/* ------- Student list CSS Start ----------- */
+.st-record{
+    border-radius: 8px;
+    box-shadow: 0 2px 28px #00000017;
+    padding: 30px 40px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.st-table{
+    
+}
+.st-table thead tr th, .st-table thead tr td{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--heading-color);
+}
+.st-table thead tr td{
+    color: var(--para-color);
+}
+.st-table thead tr{
+    border:1px solid var(--black-color);
+        
+}
+.st-table thead tr th, .st-table tbody tr td{
+    border-right: 1px solid var(--black-color);
+    padding: 8px;
+}
+.st-table tbody tr td{
+    text-align: center;
+    padding: 8px;
+    border-bottom: 1px solid var(--black-color);
+}
+.st-table tbody tr td:first-child{
+    border-left: 1px solid var(--black-color);
+}
+.st-table tbody tr td:last-child{
+    border-right: 1px solid var(--black-color);
+}
+.st-table tbody tr td:last-child button{
+    margin: 0 6px;
+    position: relative;
+    cursor: pointer;
+}
+.edit-btn img, .delete-btn img{
+    width: 23px;
+    height: 23px;
+}
+.st-table tbody tr td:last-child{
+    position: relative;
+}
+.st-table tbody tr td:last-child button .edit-text {
+    position: absolute;
+    top: 0;
+    left: -40px;
+    background-color: var(--heading-color);
+    color: var(--white-color);
+    font-size: 13px;
+    font-weight: 300;
+    padding: 3px 5px;
+    border-radius: 5px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all .5s ease-in-out;
+}
+.st-table tbody tr td:last-child button.edit-btn .edit-text::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent transparent transparent #333;
+}
+.st-table tbody tr td:last-child button.delete-btn .edit-text::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    transform: translateY(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent #333  transparent transparent;
+}
+.st-table tbody tr td:last-child button.delete-btn .edit-text{
+    left: auto;
+    right: -50px;;
+}
+.st-table tbody tr td:last-child button:hover .edit-text{
+    opacity: 1;
+    visibility: visible;
+}
+.error{
+    font-size: 14px;
+    font-weight: 400;
+    color: red;
+}
+.st-sucess{
+    position:fixed;
+    right: 0;
+    top: 20px;
+    background-color: var(--white-color);
+    box-shadow: 0 2px 28px #00000017;
+    padding: 20px 10px;
+    z-index: 9999999;
+}
+#sucess-msg{
+    font-size: 15px;
+    font-weight: 500;
+    color: green;
+}
+/* -------  Student List CSS Start ----------- */
+/* ------- Header CSS Start ----------- */
