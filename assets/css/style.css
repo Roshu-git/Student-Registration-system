@@ -181,6 +181,9 @@ table, td, th{
 .st-input-box input:focus, .st-input-box textarea:focus,.st-input-box select:focus,.st-input-box select:focus-visible{
     border-color: var(--primary-color);
 }
+.st-input-box select:focus-visible{
+    outline: none;
+}
 .st-input-box input[type="radio"]{
     width: auto;
     cursor: pointer;
@@ -203,8 +206,16 @@ table, td, th{
     margin: 0 auto;
     max-width: 1200px;
 }
-.st-table{
+.table-wrapper{
+    width: 100%;
+    overflow-x: auto;
+}
+.st-table {
     
+    margin: 0 auto;
+    min-width: 800px;
+    width: fit-content;
+    border-collapse: collapse;
 }
 .st-table thead tr th, .st-table thead tr td{
     font-size: 16px;
@@ -222,6 +233,9 @@ table, td, th{
 .st-table thead tr th, .st-table tbody tr td{
     border-right: 1px solid var(--black-color);
     padding: 8px;
+}
+.st-table thead tr th:last-child{
+    border-right: none;
 }
 .st-table tbody tr td{
     text-align: center;
@@ -288,12 +302,17 @@ table, td, th{
     opacity: 1;
     visibility: visible;
 }
+.st-norecord{
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--black-color);
+}
 .error{
     font-size: 14px;
     font-weight: 400;
     color: red;
 }
-.st-sucess{
+.st-success{
     position:fixed;
     right: 0;
     top: 20px;
@@ -302,10 +321,96 @@ table, td, th{
     padding: 20px 10px;
     z-index: 9999999;
 }
-#sucess-msg{
+#success-msg{
     font-size: 15px;
     font-weight: 500;
     color: green;
 }
 /* -------  Student List CSS Start ----------- */
-/* ------- Header CSS Start ----------- */
+/* ------- Responsive CSS Start ----------- */
+@media (max-width:1250px){
+    .st-header-left{
+        padding-left: 15px;
+    }
+}
+@media (max-width:1230px){
+    .st-record{
+        padding: 30px 20px;
+    }
+}
+@media (max-width:1199px){
+    .st-header-right {
+        max-width: 580px;
+    }
+    .st-record {
+        max-width: 1100px;
+    }
+    .st-table thead tr th:first-child, .st-table tbody tr td:first-child{
+        min-width: 100px;
+    }
+    .st-table thead tr th:last-child, .st-table tbody tr td:last-child{
+        min-width: 120px;
+    }
+}
+@media (max-width:1127px){
+    .st-table thead tr th:nth-child(4), .st-table tbody tr td:nth-child(4){
+        min-width: 150px;
+    }
+
+    .st-record {
+        max-width: 950px;
+    }
+}
+
+@media (max-width:1024px){
+}
+@media (max-width:991px){
+    .st-header-left h1{
+        font-size: 35px;
+    }
+    .st-header-right {
+        max-width: 500px;
+    }
+    .st-record {
+        max-width: 880px;
+        margin:0 10px;
+    }
+}
+@media (max-width:860px){
+    .st-header-right {
+        max-width: 460px;
+    }
+}
+@media (max-width:810px){
+    .st-header-right {
+        max-width: 410px;
+    }
+}
+@media (max-width:767px){
+    .st-header-right {
+        max-width: fit-content;
+    }
+    .st-header-section{
+        padding: 30px 0 50px;
+    }
+}
+@media (max-width:575px){
+    .st-header-left{
+        max-width: fit-content;
+    }
+    .st-forms{
+        padding: 30px 20px;
+    }
+}
+@media (max-width:480px){
+    .st-header-left h1 {
+        font-size: 30px;
+    }
+    .st-navbar .nav-btn{
+        font-size: 16px;
+    }
+}
+@media (max-width:1230px){}
+@media (max-width:1230px){}
+@media (max-width:1230px){}
+/* ------- Responsive CSS end ----------- */
